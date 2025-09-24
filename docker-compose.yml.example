@@ -1,0 +1,11 @@
+version: '3.1'
+services:
+  server:
+    image: auth:v0.1
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config.yml:/config.yml
+      - ./firebase.json:/firebase.json
+    environment:
+      - GOOGLE_APPLICATION_CREDENTIALS=/firebase.json

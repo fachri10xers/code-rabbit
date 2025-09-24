@@ -1,0 +1,41 @@
+platform:
+  env: 
+  port: 
+  base_url: 
+  version: 
+db:
+  host: 
+  user: 
+  password: 
+  port: 
+  schema: 
+  migrate_schema: false
+  migrate_data: false
+  debug: true
+auth:
+  secret_key: "SvkCDOGJ453qT2dzEaMCO8zsdickxcGg"
+  token_expiry: 24 #hours
+  auth_link: ""
+  generated_password_length: 8
+firebase_config:
+  credential_path: 
+shopify_config:
+  redirect_path: 
+  scope: 
+  credentials: # must be an array
+    - api_key:
+      api_secret:
+postmark:
+  server_token: 
+  account_token: 
+  admin_email: 
+  admin_name: 
+  reply_to_email: 
+  template_id_map:
+    otp-email: 
+    invitation-email:  
+otp_config:
+  max_characters: 6
+  rate_limit: 45 #seconds
+webhooks:
+  created-auth:
